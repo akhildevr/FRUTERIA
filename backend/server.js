@@ -5,6 +5,7 @@ require("dotenv").config();
 const orderRoutes = require("./routes/orderRoutes");
 const itemRoutes = require("./routes/itemRoutes");
 const analyticsRoutes = require("./routes/analyticsRoutes");
+const customerRoutes = require("./routes/customerRoutes");
 const app = express();
 app.use(cors());
 app.use(express.json());
@@ -16,6 +17,7 @@ console.log("MongoDB Connected");
 app.use("/api/orders", orderRoutes);
 app.use("/api/items", itemRoutes);
 app.use("/api/admin", analyticsRoutes);
+app.use("/api/customers", customerRoutes);
 app.listen(process.env.PORT || 5000, () => {
 console.log("Server Running");
 });
