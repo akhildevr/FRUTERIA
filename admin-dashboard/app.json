@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "acd80550-fd43-4623-bfd7-01888e196514"
+      }
+    },
+    "android": {
+      "package": "com.akhildevr.admindashboard"
+    }
+  }
+}
